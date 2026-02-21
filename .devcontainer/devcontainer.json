@@ -1,0 +1,17 @@
+{
+    "name": "PHP Cloud App",
+    "image": "mcr.microsoft.com/devcontainers/php:8.2",
+    "features": {
+        "ghcr.io/devcontainers/features/node:1": {}
+    },
+    "forwardPorts": [8080],
+    "postCreateCommand": "sudo chmod -R 777 storage",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "bmewburn.vscode-intelephense-client",
+                "ms-azuretools.vscode-docker"
+            ]
+        }
+    }
+}
